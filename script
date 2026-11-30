@@ -1,0 +1,31 @@
+
+let items = 0;
+let total = 0;
+
+function addToCart(price) {
+
+    items++;
+    total = total + price;
+
+    document.getElementById("items").innerHTML = items;
+
+    document.getElementById("total").innerHTML = total;
+
+}
+
+function placeOrder() {
+
+    if (items == 0) {
+        alert("Please add some food first!");
+    }
+    else {
+        alert("Your Potato order has been placed!");
+
+        items = 0;
+        total = 0;
+
+        document.getElementById("items").innerHTML = items;
+        document.getElementById("total").innerHTML = total;
+    }
+
+}
